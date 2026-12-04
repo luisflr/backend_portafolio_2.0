@@ -41,7 +41,7 @@ ALLOWED_HOSTS = [
     "localhost",
     ".railway.app",
     "luisflr.com",
-    "luisgfr.com"
+    "luisgfr.com",
     "www.luisflr.com",
 ] 
 
